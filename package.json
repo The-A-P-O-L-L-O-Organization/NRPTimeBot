@@ -31,15 +31,15 @@
     "dotenv": "^18.0.10"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@bufbuild/buf": "^1.75.0",
+    "@biomejs/biome": "^2.6.10",
+    "@bufbuild/buf": "^1.76.0",
     "@semantic-release/changelog": "^7.0.0",
     "@semantic-release/git": "^11.0.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "conventional-changelog-conventionalcommits": "^10.4.1",
     "husky": "^9.1.7",
-    "semantic-release": "^26.0.1",
+    "semantic-release": "^26.0.2",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   },
